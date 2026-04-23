@@ -1,2 +1,3 @@
 Nombre usuario : Carlos
 Correo electrónico: carlos0345@hotmail.com
+tecnología en análisis y desarrollo de software
