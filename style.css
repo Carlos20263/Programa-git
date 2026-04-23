@@ -1,0 +1,77 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+
+.menu{
+list-style: none;
+background-color: aquamarine;
+padding: 20px;
+}
+
+.menu li{
+position: relative;
+display: inline-block;
+}
+
+/* Color letras inicio - prod -servicios */
+.menu li a{
+color: #1d1919de;
+text-decoration: none;
+padding: 10px 20px;
+display: block;
+}
+
+.menu li:hover ul{
+display: block;
+}
+
+/* Color Barra de los despegables */
+.menu ul{
+display: none;
+position: absolute;
+top: 100%;
+left: 0;
+background-color: aquamarine; /*color fondo despegables*/
+list-style: none;
+}
+
+.menu ul li{
+display: block;
+}
+
+/* Deségable de Belleza */
+.menu ul li a{
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: #333;  /*color letra despegables*/
+    white-space: nowrap; /* para que el texto no se parta */
+}
+
+/* para desplegar el menu de productos */
+.menu ul li a :hover{
+    background-color: red;
+}
+
+/* Ancho barra  de fondo*/
+.menu li a{
+text-decoration: none;
+padding: 10px;
+
+}
+
+/* para desplegar el menu de servicios */
+.menu li:hover ul{
+    display: block;
+}
+
+/* para desplegar el menu de Contacto */
+.menu li:hover ul{
+    display: block;
+
+    }
+
+
+    
